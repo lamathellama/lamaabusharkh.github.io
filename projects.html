@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Lama Abusharkh's portfolio website</title>
+<meta charset="utf-8"> <!--elke taal kan worden weergegeven op mijn website-->
+ <!--metadata zodat het makkelijker is om mijn website te vinden-->
+<meta name="author" content= "Lama Abusharkh">
+<meta name="description" content="portfolio website van Lama Abusharkh">
+<meta name="keywords" content="Lama Abusharkh, portfolio, kottenpark, vwo, informatica, hsl">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Parisienne&display=swap" rel="stylesheet">
+<!-- <link href="https://fonts.googleapis.com/css2?family=Playfair+Display&display=swap" rel="stylesheet">font is gratis maar werkt niet -->
+ <link href="style.css" rel="stylesheet" type="text/css"/>
+ 
+<style>
+* {
+  box-sizing: border-box;
+}
+
+
+body{
+  /* background-image:url(https://i.ibb.co/x1G73xq/Services.png); */
+  background-size: 100%;
+  height:400px;
+  background-attachment: fixed;
+}
+
+
+/* .header{ */
+/* background-image:url(https://i.ibb.co/72jSCMY/LA-blue.png); */
+/* background-size: 100%; */
+/* justify-content: center; */
+/* align-items: center;  */
+/* height: 139px; */
+/* } */
+   
+.navigatiebalk{
+  display: flex; /* Use Flexbox for layout */
+  justify-content: space-around; /* Evenly distribute links with space between them */
+  align-items: center; /* Vertically center the links */
+  background-color: white;
+  padding: 0; /* Remove default padding */
+}
+
+.navigatiebalk a{
+  color: black;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  flex-grow: 1; 
+  font-size:15px;
+}
+
+
+.navigatiebalk a:hover{ /*zodat de kleur verandert als je er met je muis overheen gaat */
+  background-color: #ddd;
+  color: black;
+}
+footer {
+            background-color: white;
+            color: black;
+            text-align: center;
+            padding: 10px;
+            font-size: 14px;
+            position:fixed;
+            bottom:0px;
+            width:100%;
+            height:10px;
+            /* margin:30px; */
+            padding:30px;
+            font-family: "Poppins", sans-serif;
+            font-weight: 400;
+            font-style: normal;
+        }
+/* .footer a{ text-align: center;
+            padding: 15px;
+            font-size: 14px;
+            position:fixed;
+            bottom:0px;
+            width:100%;
+            height:10px;
+            margin-top:30px;
+            padding-top:30px;
+        } */
+        p{
+            color:black;
+            text-align:center;
+            margin-bottom:25px;
+            font-family: "Poppins", sans-serif;
+            font-weight: 400;
+            font-style: normal;
+          }
+        h3{
+            color: #f5a2a2;
+            text-align:center;
+            margin-bottom: -10px;
+            margin-top: 100px;
+            font-family: "Poppins", sans-serif;
+            font-weight: 400;
+            font-style: normal;
+          }
+        h1{
+            color:#f5a2a2;
+            text-align: center;
+            font-family: "Parisienne", cursive;
+            font-weight: 400;
+            font-style: normal;
+            margin-top:0px;
+            margin-bottom: 0px;
+            /* -webkit-text-stroke-width: 1px; hierdoor komt er een lijn om de letters heen */
+            /* -webkit-text-stroke-color: black;hierdoor komt er een lijn om de letters heen */
+            font-size: 100px;
+          } 
+        
+        .gekozen{
+            margin-top:0px;
+            margin-bottom:0px;
+          }
+        
+        .content { /*zodat de content op zijn plek blijft*/
+          padding: 50px;
+          display: flex;
+          flex-direction: column;
+          align-items: center;
+        }
+
+
+.hobbys { /* bepaalt de plek van de rechthoekenwaar mijn hobby's instaan*/
+  display: flex;
+  align-items: center;
+  margin-bottom: 30px;
+  max-width: 800px;
+}
+
+.hobbys .button { /*groene rechthoeken waar mijn hobby's instaan*/
+  /* background-color:#AED952; */
+  color: black;
+  padding: 15px 25px;
+  font-size: 18px;
+  text-align: center;
+  margin-right: 20px;
+  /* font-weight: bold; */
+  border: 2px solid rgb(0,0,0); 
+  
+  text-transform: uppercase;
+  white-space: nowrap;
+  border-radius: 0px;
+  font-family: "Poppins", sans-serif;
+}
+
+.hobbys .text {/* tekst in groene rechthoeken*/
+  font-size: 12px;
+  line-height: 1.8;
+  text-align: left;
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  color:black;
+}
+</style>
+</head>
+<body>
+
+<div class="header">
+    <!--zodat de header niet de breedte van de hele website vult-->
+  <div style="width: 75px;"></div>
+</div>
+
+<div class="navigatiebalk"> 
+<!--opties van navigatiebalk-->
+     <a href="homepage.html">HOME</a>
+  <a href="overmezelf.html">WHO IS LAMA</a>
+  <a href="hobbiesandinterests.html">HOBBIES AND INTERESTS</a>
+  <a href="projects.html">PROJECTS</a>
+  <!-- <a href="fotos.html">FOTO'S</a> -->
+</div>
+<h3>MY</h3> <h1><i>projects</i></h1>
+<div class="content">
+  <div class="hobbys">
+    <div class="button">Data visualization</div> 
+  <!--hobby toegelicht-->
+  <div class="text">My data visualization displays the share of women in tertiary education worldwide, based on data from the World Bank Group. Through an interactive choropleth map made using JavaScript and D3. The map illustrates how women’s enrollment in higher education varies across different countries and regions. Through a color gradient, tooltips, and the option to toggle between a bar chart and a choropleth, users can easily explore and compare the data. </div>
+  </div>
+
+  <div class="hobbys">
+    <div class="button">NetLogo model virus</div>
+    <!--hobby toegelicht-->
+    <div class="text">Using Netlogo 6.4.0, I created a model of a virus that constantly changes in order to escape the immune system. With variables such as the starting amount of viruses, the chance and decline of mutations, the lifespan of anti-cellulites and their strength, the strength of the immune system and the reproduction of the viruses, the human immune system is portrayed in a palatable and simple way.</div>
+  </div>
+
+  <div class="hobbys">
+    <div class="button">Python text-based game</div>
+    <!--hobby toegelicht-->
+    <div class="text">My Python text-based game uses simple player inputs and lists to recognize different words and synonyms. The choices lead to different outcomes and three possible endings. A loop allows the player to restart the game after finishing. The game takes place in a Jumbo supermarket and its surroundings.</div>
+  </div>
+</div>
+
+
+<footer>
+  &copy; 2024 Lama Abusharkh - Alle rechten voorbehouden
+</footer>
+
+</body>
+</html>
